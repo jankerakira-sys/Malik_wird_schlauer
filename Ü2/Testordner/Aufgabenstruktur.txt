@@ -1,0 +1,12 @@
+# -- vorberietung --
+# testordner erstellen (generisch --> filepath + NAME)
+# sortiert ordner erstellen
+# 10 testdateien im testordner erstellen
+# sortierer erstellen
+
+# -- ausfuehrung -- 
+# sortierer liest die 10 testdateien ein (vom testordner)
+# sortierer liest liste mit testdateien ein (global)
+# sortierer vergleicht die testdateien mit der liste (tabelle?, Bild?...)
+# verwende generische funktion um sub-order (tabelle, bilder) zu erstellen
+# verwende generische funktion um die datei in die order zu schreiben (generisch --> filepath + NAME)
